@@ -1,0 +1,55 @@
+@font-face {
+  font-family: 'Norse';
+  src: url('fonts/Norsebold.otf') format('opentype');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    /* font-family: 'Norse', sans-serif; */
+    min-height: 100vh;
+    display: flex;
+}
+
+.hero{
+    background-image: url('images/leaves-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    width: 30vw;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-top: 84px;
+    padding-bottom: 16px;
+}
+.hero .logo{
+    font-family: 'Norse', sans-serif;
+    font-weight: bold;
+    font-size: 84px;
+    width: 100%;
+    color: white;
+    background-color: rgba(10, 10, 10, 0.355);
+    overflow: hidden;
+    padding: 20px 0;
+    display: flex;
+    justify-content: center;
+}
+.hero .logo img{
+    max-height: 100px;
+}
+.hero .mark{
+    /* background-color: lightcoral; */
+    width: 100%;
+    align-self: flex-end;
+    text-align: center;
+    color: white;
+    font-size: 12px;
+}
