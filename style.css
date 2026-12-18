@@ -55,7 +55,7 @@ body{
 }
 
 .signup{
-    background-color: #;
+    /* background-color: #; */
     flex: 1;
     display: flex;
     flex-direction: column;
@@ -74,9 +74,6 @@ body{
     font-size: 24px;
     font-weight: 600;
     margin: 32px 0;
-}
-.form{
-    /* background-color: lightcoral; */
 }
 
 .form h2{
